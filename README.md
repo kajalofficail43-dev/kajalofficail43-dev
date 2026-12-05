@@ -1,99 +1,176 @@
-I'm an aspiring Software Tester with six months of software testing training and hands-on experience through practical testing projects.
+# Hi, I'm Kajal 👋
 
-I have knowledge of Manual Testing, API Testing, and beginner-level Automation Testing. I enjoy identifying defects, validating application functionality, writing test cases, and improving software quality.
+### Software Tester | Manual Testing | API Testing | Automation Testing
 
-I'm currently building my skills in Selenium WebDriver with Python and looking for opportunities as a Software Tester / Junior QA Engineer.
+I'm an aspiring Software Tester with six months of software testing training and practical experience gained through hands-on testing projects.
+
+I have a foundation in Manual Testing, API Testing, and beginner-level Automation Testing. I enjoy testing applications, identifying defects, validating functionality, and maintaining clear test documentation to help improve software quality.
+
+Currently, I'm strengthening my automation testing skills using Selenium WebDriver and Python while looking for opportunities as a **Software Tester / Junior QA Engineer**.
+
+---
+
+## 👩‍💻 About Me
+
 - 🔍 Interested in Software Testing and Quality Assurance.
-- 🧪 Practising Manual Testing, Functional Testing, Regression Testing and API Testing.
+- 🧪 Practising Manual Testing, Functional Testing, Regression Testing, and Exploratory Testing.
 - 🤖 Learning Automation Testing using Selenium WebDriver and Python.
-- 🌐 Familiar with REST APIs and Postman.
-- 🗄️ Knowledge of SQL and MySQL database validation.
-- 📋 Familiar with Jira, SDLC, STLC and Agile methodologies.
-- 🎯 Looking for an entry-level Software Tester / QA Engineer opportunity.
-- 📍 Based in Faridabad, Haryana, India.
-Manual Testing
+- 🌐 Familiar with REST API Testing using Postman.
+- 🗄️ Knowledge of SQL, MySQL, and Database Validation.
+- 📋 Familiar with SDLC, STLC, Agile, Scrum, and Defect Life Cycle.
+- 🐞 Interested in identifying, documenting, and reporting software defects.
+- 🎯 Actively looking for entry-level Software Testing / QA Engineer opportunities.
+- 📍 Faridabad, Haryana, India.
+
+---
+
+## 🛠️ Technical Skills
+
+### Manual Testing & Quality Assurance
+- Test Case Design & Test Scenarios
 - Functional Testing
 - Regression Testing
-- Smoke Testing
-- Sanity Testing
-- Retesting
-- Exploratory Testing
+- Smoke & Sanity Testing
+- Retesting & Exploratory Testing
 - Positive & Negative Testing
-- Test Case Design
-- Bug Reporting
-- Defect Life Cycle
-API Testing
+- Boundary Value Analysis
+- Equivalence Partitioning
+- Bug Reporting & Defect Life Cycle
+
+### API & Database Testing
 - Postman
 - REST API Testing
-- HTTP Methods
-- Status Codes
+- HTTP Methods & Status Codes
 - JSON Validation
-- Response Validation
-Automation Testing
+- Response & Header Validation
+- SQL & MySQL
+- Database Validation
+
+### Automation Testing
 - Selenium WebDriver
 - Python (Beginner)
 - Selenium Locators
 - Assertions
 - Explicit Waits
-Database
-- SQL
-- MySQL
-- Database Validation
-Tools
+
+### Tools & Technologies
 - Jira
-- Git & GitHub
 - Chrome DevTools
+- Git & GitHub
 - VS Code
-Web Technologies
 - HTML5
 - CSS3
 - JavaScript
-Testing Concepts
-- SDLC & STLC
+
+### Testing Processes & Fundamentals
+- Software Development Life Cycle (SDLC)
+- Software Testing Life Cycle (STLC)
 - Agile & Scrum
 - QA Documentation
 - Compatibility Testing
 - Usability Testing
 - Accessibility Testing
-Technologies: HTML, CSS, JavaScript, Open-Meteo API
+
+### Core Computer Science
+- Data Structures & Algorithms (DSA)
+- Object-Oriented Programming (OOP)
+- Database Management Systems (DBMS)
+- Operating Systems
+- Computer Networks
+
+---
+
+## 🚀 Featured Testing Projects
+
+### 1. WeatherSphere Pro – Weather Dashboard
+
+**Tech Stack:** HTML5, CSS3, JavaScript, Open-Meteo API
+
 - Designed and executed 30 manual test cases.
-- Recorded 28 PASS, 1 FAIL and 1 NEEDS REVIEW.
-- Tested functionality, UI, input validation, API responses and error handling.
+- Achieved 28 PASS, 1 FAIL, and 1 NEEDS REVIEW result.
+- Tested application functionality, UI, input validation, responsive behaviour, API responses, and error handling.
 - Documented 3 defects with severity and priority.
-- Used Chrome DevTools for debugging and inspection.
-Technologies: HTML, CSS, JavaScript, REST APIs
+- Used Chrome DevTools to inspect Console, Network, cookies, and local storage.
+
+### 2. Tech News Dashboard – News Aggregator
+
+**Tech Stack:** HTML5, CSS3, JavaScript, REST APIs
+
 - Designed and executed 30 manual test cases.
-- Tested dashboard loading, topic selection, article details and navigation.
-- Tested infinite scrolling, refresh and responsive UI.
-- Recorded 30 PASS results within the tested scope.
+- Tested dashboard loading, topic selection, article details, and navigation.
+- Validated infinite scrolling, refresh functionality, and responsive UI.
+- Recorded 30 PASS results with no confirmed defects within the tested scope.
 - Maintained structured QA documentation.
-Technologies: Postman, REST API, JSON, HTTP
+
+### 3. Postman API Testing Collection
+
+**Tech Stack:** Postman, REST API, JSON, HTTP
+
 - Created and executed 6 API test cases.
-- Tested GET, POST, PUT, PATCH and DELETE requests.
-- Validated status codes, JSON response fields and headers.
-- Tested positive and negative scenarios.
+- Tested GET, POST, PUT, PATCH, and DELETE requests using JSONPlaceholder.
+- Validated HTTP status codes, JSON response fields, headers, and Content-Type.
+- Covered positive and negative testing scenarios.
 - Maintained reusable Postman collections and test evidence.
-Technologies: Selenium WebDriver, Python
+
+### 4. E-Commerce Manual QA & Automation Testing
+
+**Tech Stack:** Selenium WebDriver, Python
+
 - Created and executed 25 manual test cases.
-- Tested login, negative login, product functionality, sorting and cart workflows.
-- Automated positive and negative login scenarios.
-- Automated product sorting using Selenium.
-- Used locators, assertions and explicit waits.
-Bachelor of Arts (B.A.) – Pursuing
-- Maharshi Dayanand University
-- Expected Graduation: 2028
-Software Testing Training
-- SCA Live
+- Tested login, negative login, product functionality, sorting, cart workflows, input validation, and responsive UI.
+- Automated positive and negative login scenarios using Selenium WebDriver.
+- Automated product sorting using Selenium locators, assertions, and explicit waits.
+- Maintained test cases and defect documentation.
+
+---
+
+## 🎓 Education
+
+**Bachelor of Arts (B.A.) – Pursuing**
+
+Maharshi Dayanand University  
+Expected Graduation: 2028
+
+**Class 12th – 89%**
+
+Government School, Arua Sahupura Khadar  
+HBSE | 2023
+
+---
+
+## 📜 Training & Certifications
+
+**Software Testing Training – SCA Live**
 - Duration: 6 Months
-- Completed: 2026
+- Status: Completed
+- Year: 2026
+
+---
+
+## 🌱 Currently Improving
+
 - Selenium WebDriver with Python
 - Automation Framework Development
 - API Automation Testing
-- SQL Queries
-- Real-world QA Practices
-- 📧 Email: [kajalofficial43@gmail.com](mailto:kajalofficial43@gmail.com)
-- 💼 LinkedIn: https://www.linkedin.com/in/kajalofficial-dev/
-- 🐙 GitHub: https://github.com/kajalofficail43-dev
-To start my career as a Software Tester, contribute to software quality through effective testing practices, and continuously improve my technical and automation testing skills.
+- SQL Queries and Database Testing
+- Practical Software Testing Techniques
+- Test Case Design and Defect Reporting
 
-Thank you for visiting my profile!
+---
+
+## 🤝 Connect With Me
+
+- 📧 **Email:** [kajalofficial43@gmail.com](mailto:kajalofficial43@gmail.com)
+- 💼 **LinkedIn:** [linkedin.com/in/kajalofficial-dev](https://www.linkedin.com/in/kajalofficial-dev/)
+- 🐙 **GitHub:** [github.com/kajalofficail43-dev](https://github.com/kajalofficail43-dev)
+
+---
+
+## 🎯 Career Objective
+
+To begin my career as a Software Tester / Junior QA Engineer, apply my knowledge of manual and API testing, develop my automation testing skills, and contribute to delivering reliable and quality software.
+
+---
+
+⭐ Thank you for visiting my GitHub profile!
+
